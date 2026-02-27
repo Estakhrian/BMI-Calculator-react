@@ -19,10 +19,10 @@ export default function Bmi() {
   const calcBmi = (e) => {
     e.preventDefault()
 
-    if (!wieght || wieght < 40) {
+    if (!wieght || wieght < 40 || wieght > 140) {
       setWieghtError(true)
       setWieght(0)
-    } else if (!height || height < 1.30) {
+    } else if (!height || height < 1.30 || height > 2.2) {
       setHeightError(true)
       setHeight(0)
     }
